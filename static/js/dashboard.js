@@ -12,7 +12,6 @@ const state = {
 
 // DOM Elements
 const elements = {
-    dashboard: null,
     loading: null,
     error: null,
     weatherDisplay: null,
@@ -25,8 +24,8 @@ const elements = {
  * Initialize the application
  */
 function init() {
+    console.log('Initializing Weather Dashboard...');
     // Cache DOM elements
-    elements.dashboard = document.getElementById('dashboard');
     elements.loading = document.getElementById('loading');
     elements.error = document.getElementById('error');
     elements.weatherDisplay = document.getElementById('weather-display');
@@ -50,7 +49,9 @@ function init() {
  * Detect user's location using Geolocation API
  */
 function detectLocation() {
+    console.log('Attempting to detect location...');
     if (!navigator.geolocation) {
+        console.error('Geolocation is not supported by this browser.');
         showError('Geolocation is not supported by your browser. Please enter your city manually.');
         showManualInput();
         return;
@@ -61,11 +62,13 @@ function detectLocation() {
     navigator.geolocation.getCurrentPosition(
         // Success callback
         (position) => {
+            console.log('Geolocation success:', position.coords);
             const { latitude, longitude } = position.coords;
             fetchWeatherByCoords(latitude, longitude);
         },
         // Error callback
         (error) => {
+            console.error('Geolocation error:', error);
             let errorMessage = 'Could not detect your location. ';
 
             switch (error.code) {
