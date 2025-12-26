@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Weather Dashboard - Real-time Weather Information{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">🌤️</div>
+        <h1>Weather Dashboard</h1>
+        <p class="subtitle">Real-time weather information at your fingertips</p>
+    </header>
+    
+    <!-- Loading State -->
+    <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p class="loading-text">Detecting your location...</p>
+    </div>
+    
+    <!-- Error Message -->
+    <div id="error" class="message message-error hidden">
+        <span class="message-icon">⚠️</span>
+        <span class="message-text"></span>
+    </div>
+    
+    <!-- Weather Display -->
+    <div id="weather-display" class="dashboard hidden">
+        <!-- Weather data will be inserted here by JavaScript -->
+    </div>
+    
+    <!-- Manual Input Section -->
+    <div id="manual-input" class="manual-input hidden">
+        <div class="glass-card">
+            <h2>Search by City</h2>
+            <p class="subtitle">Enter a city name to get weather information</p>
+            
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    class="city-input" 
+                    placeholder="Enter city name (e.g., Cairo, London, New York)"
+                    autocomplete="off"
+                >
+                <button id="search-btn" class="btn">
+                    <span>Search</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/dashboard.js' %}"></script>
+{% endblock %}
