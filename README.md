@@ -4,25 +4,25 @@ A modern, premium weather dashboard built with Django and OpenWeatherMap API. Fe
 
 ![Weather Dashboard](https://images.unsplash.com/photo-1592210454132-328629aff92d?auto=format&fit=crop&w=1000&q=80)
 
-## ✨ Features
+##  Features
 
-- **📍 Automatic Location Detection**: Detects user's location via Geolocation API.
-- **🔍 Manual City Search**: Fallback search for any city worldwide.
-- **🎨 Premium UI Design**:
+- ** Automatic Location Detection**: Detects user's location via Geolocation API.
+- ** Manual City Search**: Fallback search for any city worldwide.
+- ** Premium UI Design**:
   - Glassmorphism effects
   - Dynamic gradient backgrounds based on weather
   - Smooth CSS animations
   - Responsive design (Mobile & Desktop)
-- **⚡ Real-time Data**: Fetches current temperature, humidity, wind speed, and "feels like" temp.
-- **🛡️ Robust Error Handling**: Handles network errors, invalid API keys, and missing locations gracefully.
+- ** Real-time Data**: Fetches current temperature, humidity, wind speed, and "feels like" temp.
+- ** Robust Error Handling**: Handles network errors, invalid API keys, and missing locations gracefully.
 
-## 🛠️ Prerequisites
+##  Prerequisites
 
 Before you begin, ensure you have:
 - **Python 3.8+** installed.
 - An **OpenWeatherMap API Key** (Free). [Get it here](https://home.openweathermap.org/api_keys).
 
-## 🚀 Installation & Setup
+##  Installation & Setup
 
 Follow these steps to get the project running in minutes:
 
@@ -84,7 +84,7 @@ The project includes comprehensive unit tests. To run them:
 python manage.py test weather.tests
 ```
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 weather_dashboard/
@@ -107,7 +107,7 @@ weather_dashboard/
 └── requirements.txt        # Python Dependencies
 ```
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### "API key not configured" Error
 - Ensure you created the `.env` file in the root directory.
@@ -122,9 +122,12 @@ weather_dashboard/
 - Ensure you allowed location access in your browser.
 - If using manual search, check the spelling of the city name.
 
-## 📝 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
-*Built with ❤️ using Django & Vanilla JS*
+*Built with  using Django & Vanilla JS*
+
+
+
